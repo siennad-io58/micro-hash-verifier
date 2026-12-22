@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "micro-hash-verifier"
+version = "0.3.4"
+description = "Lightweight Python CLI utility (f9f0ab) for hash verifier with clean stdout formatting."
+authors = [{ name = "siennad-io58" }]
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+hash-verifier = "hash_verifier.cli:main"
