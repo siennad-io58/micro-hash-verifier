@@ -1,0 +1,12 @@
+# siennad-io58 local ignores (f9f0ab)
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+dist/
+build/
+*.egg-info/
+.venv/
+.coverage
+.ruff_cache/
+*.log
